@@ -1,4 +1,4 @@
-These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. For convenience, we have also packaged all installation instructions into a script.
+These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. For convenience, we have packaged all installation instructions into a script.
 
 # Installation Using Script
 
