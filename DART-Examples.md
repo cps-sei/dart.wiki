@@ -64,14 +64,14 @@ cd $DMPL_ROOT/docs/tutorial
 dmpl-sim.sh example-01.mission
 ```
 
-A V-REP window will open and simulation will start automatically. Here is a video of what you can expect to see. Output from all processes spawned (V-REP and the 3 DART nodes) will be saved in `outdir`. Replace `outdir` with any suitable directory name by editing `example-01.mission` and rerunning the simulation. You can also change other simulation parameters by editing `example-01.mission` appropriately. This holds for all examples here. To run with a slightly different initial configuration, enter the following commands:
+A V-REP window will open and simulation will start automatically. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex01-1) of what you can expect to see. Output from all processes spawned (V-REP and the 3 DART nodes) will be saved in `outdir`. Replace `outdir` with any suitable directory name by editing `example-01.mission` and rerunning the simulation. You can also change other simulation parameters by editing `example-01.mission` appropriately. This holds for all examples here. To run with a slightly different initial configuration, enter the following commands:
 
 ```
 cd $DMPL_ROOT/docs/tutorial
 dmpl-sim.sh example-01-2.mission
 ```
 
-Here is a video of what you can expect to see.
+Here is a [video](http://cps-sei.github.io/dart/videos.html#ex01-2) of what you can expect to see.
 
 # Example 2. UAV Leader Protection: 5 UAVs
 
@@ -119,7 +119,7 @@ cd $DMPL_ROOT/docs/tutorial
 dmpl-sim.sh example-02.mission
 ```
 
-To run the example on a small map, enter the following commands. Here is a video of what you can expect to see.
+To run the example on a small map, enter the following commands. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex02-1) of what you can expect to see.
 
 ```
 cd $DMPL_ROOT/docs/tutorial
@@ -160,7 +160,7 @@ cd $DMPL_ROOT/docs/tutorial
 dmpl-sim.sh example-03.mission
 ```
 
-To run the example on a small map, enter the following commands. Here is a video of what you can expect to see.
+To run the example on a small map, enter the following commands. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex03-1) of what you can expect to see.
 
 ```
 cd $DMPL_ROOT/docs/tutorial
@@ -257,7 +257,7 @@ cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
 dmpl-sim.sh example-05.mission
 ```
 
-Here is a video of what you might expect to see. Note that the nodes switch to the tight formation before they enter the high hazard area, and back to the loose formation after they leave the high hazard area.
+Here is a [video](http://cps-sei.github.io/dart/videos.html#ex05-1) of what you might expect to see. Note that the nodes switch to the tight formation before they enter the high hazard area, and back to the loose formation after they leave the high hazard area.
 
 # Troubleshooting Tips
 
