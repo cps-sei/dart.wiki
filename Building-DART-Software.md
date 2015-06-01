@@ -1,8 +1,8 @@
-These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. For convenience, we have packaged all installation instructions into a script.
+These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04.
 
 # Installation Using Script
 
-To install DART in `$HOME/dart-install`, run the following commands:
+For convenience, we have packaged all installation instructions into a script. To install DART in `$HOME/dart-install`, run the following commands:
 
 ```
 cd /tmp
