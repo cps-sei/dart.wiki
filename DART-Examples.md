@@ -263,6 +263,7 @@ To run the example on a small map, enter the following command. The top right qu
 
 ```
 cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
+make
 dmpl-sim.sh example-05.mission
 ```
 
