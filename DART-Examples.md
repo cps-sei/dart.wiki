@@ -175,26 +175,32 @@ NOTE: remember to disable any firewalls or enable multicast for the firewall or 
 
 ## Verification
 
-To verify this example with 5 rounds using CBMC run the following commands:
+This example cannot be verified with our current approach since its correctness depends on assumptions about the relative velocities of the different nodes. This is something we cannot model at the moment, but is part of our ongoing research. To verify this example with 10 rounds using CBMC run the following commands:
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc -n 9 -r 5 -s -o example-04.c example-04.dmpl
+dmplc -n 9 -r 10 -s -o example-04.c example-04.dmpl
 cbmc example-04.c
 ```
 
 This should finish with the following line:
 
 ```
-VERIFICATION SUCCESSFUL
+VERIFICATION FAILED
 ```
 
 The above uses a 10x10 grid hardcoded in the example. To verify with a different grid size, e.g., 6x6, run the following commands:
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 -n 9 -r 5 -s -o example-04.c example-04.dmpl
+dmplc --DX 6 --DY 6 -n 9 -r 10 -s -o example-04.c example-04.dmpl
 cbmc example-04.c
+```
+
+which should also finish with the following line (but more quickly):
+
+```
+VERIFICATION FAILED
 ```
 
 ## Simulation
