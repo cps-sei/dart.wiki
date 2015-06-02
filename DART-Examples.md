@@ -234,7 +234,7 @@ To verify this example with 5 rounds using CBMC run the following commands:
 ```
 cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
 dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-05.c example-05.dmpl
-cbmc --unwind 7 example-05.c
+cbmc example-05.c
 ```
 
 This should finish with the following line:
@@ -248,7 +248,7 @@ To see a verification failure, run the following commands:
 ```
 cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
 dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-05.bug1.c example-05.bug1.dmpl
-cbmc --unwind 7 example-05.bug1.c
+cbmc example-05.bug1.c
 ```
 
 This should finish with the following line:
