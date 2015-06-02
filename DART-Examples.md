@@ -192,6 +192,7 @@ VERIFICATION SUCCESSFUL
 The above uses a 10x10 grid hardcoded in the example. To verify with a different grid size, e.g., 6x6, run the following commands:
 
 ```
+cd $DMPL_ROOT/docs/tutorial
 dmplc --DX 6 --DY 6 -n 9 -r 5 -s -o example-04.c example-04.dmpl
 cbmc example-04.c
 ```
