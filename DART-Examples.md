@@ -213,7 +213,7 @@ cd $DMPL_ROOT/docs/tutorial
 dmpl-sim.sh example-04.mission
 ```
 
-To run the example on a small map, enter the following commands.
+To run the example on a small map, enter the following commands. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex04-1) of what you can expect to see.
 
 ```
 cd $DMPL_ROOT/docs/tutorial
