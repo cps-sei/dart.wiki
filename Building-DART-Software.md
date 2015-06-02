@@ -158,4 +158,4 @@ make clean
 make # or make MZSRM=0 # which doesn't require/depend on the MZSRM kernel module
 ```
 
-**Congratulations! You have built the DART Software successfully. Head over to the [DART Examples](DART-Example) so see how to use it.**
+**Congratulations! You have built the DART Software successfully. Head over to the [DART Examples](DART-Examples) so see how to use it.**
