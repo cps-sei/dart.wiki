@@ -1,8 +1,12 @@
 These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04.
 
+# Install PRISM Model Checker
+
+You have to install [PRISM](http://www.prismmodelchecker.org) manually. We recommend [downloading](http://www.prismmodelchecker.org/download.php) and compiling the source code, and making sure that the `prism` binary is on your `PATH`.
+
 # Installation Using Script
 
-For convenience, we have packaged all installation instructions into a script. To install DART in `$HOME/dart-install`, run the following commands:
+For convenience, we have packaged all remaining installation instructions into a script. To install DART in `$HOME/dart-install`, run the following commands:
 
 ```
 cd /tmp
