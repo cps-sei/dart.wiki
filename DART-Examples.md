@@ -20,7 +20,7 @@ dmplc -n 2 -r 5 -s -o example-01.c example-01.dmpl
 cbmc example-01.c
 ```
 
-This should finish in about 20s and end with the following line:
+This should finish with the following line:
 
 ```
 VERIFICATION SUCCESSFUL
@@ -139,7 +139,7 @@ dmplc -n 9 -r 5 -s -o example-03.c example-03.dmpl
 cbmc example-03.c
 ```
 
-This should finish in about 20s and end with the following line:
+This should finish with the following line:
 
 ```
 VERIFICATION SUCCESSFUL
@@ -182,7 +182,7 @@ dmplc -n 9 -r 5 -s -o example-04.c example-04.dmpl
 cbmc example-04.c
 ```
 
-This should finish in about 20s and end with the following line:
+This should finish with the following line:
 
 ```
 VERIFICATION SUCCESSFUL
@@ -229,7 +229,7 @@ dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-05.c example-05.dmpl
 cbmc --unwind 7 example-05.c
 ```
 
-This should finish in about 20s and end with the following line:
+This should finish with the following line:
 
 ```
 VERIFICATION SUCCESSFUL
@@ -243,7 +243,7 @@ dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-05.bug1.c example-05.bug1.dmpl
 cbmc --unwind 7 example-05.bug1.c
 ```
 
-This should finish in about 20s and end with the following line:
+This should finish with the following line:
 
 ```
 VERIFICATION FAILED
