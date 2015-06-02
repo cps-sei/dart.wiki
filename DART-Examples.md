@@ -100,6 +100,7 @@ VERIFICATION SUCCESSFUL
 To illustrate a verification failure, run the following commands:
 
 ```
+cd $DMPL_ROOT/docs/tutorial
 dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-02.bug1.c example-02.bug1.dmpl example-02-AADL.dmpl
 cbmc example-02.bug1.c
 ```
