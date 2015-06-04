@@ -4,7 +4,7 @@
 sudo apt-get install cbmc
 ```
 
-To watch the videos you will have to install a player other than Windows Media Player. We recommend [VLC](http://www.videolan.org/vlc/index.html).
+To watch the videos you will need a player. We recommend [VLC](http://www.videolan.org/vlc/index.html).
 
 # Example 1. Basic Collision Avoidance: 3 UAVs
 
