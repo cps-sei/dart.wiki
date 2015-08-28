@@ -127,7 +127,7 @@ cd $HOME/mzsrm/zsrmm && sudo ./unload-module.sh
 This step is optional unless you want to test out the ZSRM schedulability analysis. For our current set of examples, this step can be skipped. Download OSATE2. For this script:
 
 ```
-wget http://www.aadl.info/aadl/osate/testing/products/osate2-2.0.0-201502210502-linux.gtk.x86_64.zip
+wget https://dl.dropboxusercontent.com/u/83609895/osate2-2.0.0-201502210502-linux.gtk.x86_64.zip
 ```
 
 The version above may be no longer available, any version of OSATE after that date ('201502210502' or Feb 21 2015) should work. Point your browser to to see the current testing builds and download the version that matches your system.
