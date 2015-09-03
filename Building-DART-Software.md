@@ -2,7 +2,7 @@ These instructions have been tested on freshly installed VMs of Xubuntu 14.04 an
 
 # Quick Install
 
-If you just want to play around with DMPL, run the following commands. This required no superuser privileges, and installs a statically compiled version of `dmplc` along with examples:
+If you just want to play around with DMPL, run the following commands. This requires no superuser privileges, and installs a statically compiled version of `dmplc` along with examples:
 
 ```
 cd /tmp
