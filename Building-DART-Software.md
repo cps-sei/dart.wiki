@@ -10,7 +10,7 @@ git clone https://github.com/cps-sei/dart.git
 cd dart
 ./install-dmplc-static.sh $HOME/dart-install
 ```
-**Note** that the argument to `install-dmplc-static.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. That's it!! Head over to the [DART Examples](DART-Examples) to start playing. However, if you want to install the full DART toolchain, keep reading on.
+**Note** that the argument to `install-dmplc-static.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **That's it!** Head over to the [DART Examples](DART-Examples) to start playing. However, if you want to install the full DART toolchain, keep reading on.
 
 # Install PRISM Model Checker
 
