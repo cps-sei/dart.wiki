@@ -27,7 +27,7 @@ cd dart
 ./install.sh $HOME/dart-install
 ```
 
-**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **Note** also that the script will require your password to install packages via `sudo`. You can also follow the instructions in the rest of this page one by one.
+**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **Note** also that the script will require your password to install packages via `sudo`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one.
 
 # Install Packages
 
