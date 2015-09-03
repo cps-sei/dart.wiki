@@ -1,5 +1,17 @@
 These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04.
 
+# Quick Install
+
+If you just want to play around with DMPL, run the following commands. This required no superuser privileges, and installs a statically compiled version of `dmplc` along with examples:
+
+```
+cd /tmp
+git clone https://github.com/cps-sei/dart.git
+cd dart
+./install-dmplc-static.sh $HOME/dart-install
+```
+**Note** that the argument to `install-dmplc-static.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. That's it!! Head over to the [DART Examples](DART-Examples) to start playing. However, if you want to install the full DART toolchain, keep reading on.
+
 # Install PRISM Model Checker
 
 You have to install [PRISM](http://www.prismmodelchecker.org) manually. We recommend [downloading](http://www.prismmodelchecker.org/download.php) and compiling the source code, and making sure that the `prism` binary is on your `PATH`.
@@ -15,7 +27,7 @@ cd dart
 ./install.sh $HOME/dart-install
 ```
 
-Note that the script will require your password to install packages via `sudo`. You can also follow the instructions in the rest of this page one by one.
+**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **Note** also that the script will require your password to install packages via `sudo`. You can also follow the instructions in the rest of this page one by one.
 
 # Install Packages
 
