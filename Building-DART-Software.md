@@ -59,7 +59,7 @@ perl $ACE_ROOT/bin/mwc.pl -type gnuace ace.mwc
 make
 
 #MADARA
-git clone -b dart git://git.code.sf.net/p/madara/code $HOME/madara
+git clone -b dart-0.1 git://git.code.sf.net/p/madara/code $HOME/madara
 cd $MADARA_ROOT
 perl $ACE_ROOT/bin/mwc.pl -type gnuace MADARA.mwc
 make tests=1
@@ -100,7 +100,7 @@ Checkout and compile GAMS as follows.
 
 ```
 cd $HOME
-git clone -b dart https://github.com/jredmondson/gams.git gams
+git clone -b dart-0.1 https://github.com/jredmondson/gams.git gams
 
 export GAMS_ROOT=$HOME/gams
 export LD_LIBRARY_PATH=$GAMS_ROOT/lib:$LD_LIBRARY_PATH
@@ -163,7 +163,7 @@ Checkout and compile DMPLC.
 
 ```
 cd $HOME
-git clone -b stable https://github.com/cps-sei/dmplc.git
+git clone -b release-0.1 https://github.com/cps-sei/dmplc.git
 
 export DMPL_ROOT=$HOME/dmplc
 export PATH=$DMPL_ROOT/src/dmplc:$PATH
