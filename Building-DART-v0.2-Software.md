@@ -1,18 +1,4 @@
-# This Page Is Under Construction. See [v0.1 Instructions](Building-DART-v0.1-Software).
-
-These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04.
-
-# Quick Install
-
-If you just want to play around with DMPL, run the following commands. This requires no superuser privileges, and installs a statically compiled version of `dmplc` along with examples:
-
-```
-cd /tmp
-git clone https://github.com/cps-sei/dart.git
-cd dart
-./install-dmplc-static.sh $HOME/dart-install
-```
-**Note** that the argument to `install-dmplc-static.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **That's it!** Head over to the [DART Examples](DART-v0.1-Examples) to start playing. However, if you want to install the full DART toolchain, keep reading on.
+These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. They are for building DART v0.2. You can also see instructions for [building DART v0.1](Building-DART-v0.1-Software).
 
 # Install PRISM Model Checker
 
@@ -26,7 +12,7 @@ For convenience, we have packaged all remaining installation instructions into a
 cd /tmp
 git clone https://github.com/cps-sei/dart.git
 cd dart
-./install.sh $HOME/dart-install 0.1
+./install.sh $HOME/dart-install 0.2
 ```
 
 **Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **Note** also that the script will require your password to install packages via `sudo`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one.
@@ -61,7 +47,7 @@ perl $ACE_ROOT/bin/mwc.pl -type gnuace ace.mwc
 make
 
 #MADARA
-git clone -b dart-0.1 git://git.code.sf.net/p/madara/code $HOME/madara
+git clone -b dart-0.2 git://git.code.sf.net/p/madara/code $HOME/madara
 cd $MADARA_ROOT
 perl $ACE_ROOT/bin/mwc.pl -type gnuace MADARA.mwc
 make tests=1
@@ -102,7 +88,7 @@ Checkout and compile GAMS as follows.
 
 ```
 cd $HOME
-git clone -b dart-0.1 https://github.com/jredmondson/gams.git gams
+git clone -b dart-0.2 https://github.com/jredmondson/gams.git gams
 
 export GAMS_ROOT=$HOME/gams
 export LD_LIBRARY_PATH=$GAMS_ROOT/lib:$LD_LIBRARY_PATH
@@ -165,7 +151,7 @@ Checkout and compile DMPLC.
 
 ```
 cd $HOME
-git clone -b release-0.1 https://github.com/cps-sei/dmplc.git
+git clone -b release-0.2 https://github.com/cps-sei/dmplc.git
 
 export DMPL_ROOT=$HOME/dmplc
 export PATH=$DMPL_ROOT/src/dmplc:$PATH
@@ -176,4 +162,4 @@ make clean
 make # or make MZSRM=0 # which doesn't require/depend on the MZSRM kernel module
 ```
 
-**Congratulations! You have built the DART Software successfully. Head over to the [DART Examples](DART-v0.1-Examples) so see how to use it.**
+**Congratulations! You have built the DART Software successfully. Head over to the [DART Examples](DART-v0.2-Examples) so see how to use it.**
