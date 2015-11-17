@@ -1,4 +1,4 @@
-# This Page Is Under Construction. Use [Instructions](Building-DART-v0.1-Software) for v0.1.
+# This Page Is Under Construction. See [v0.1 Instructions](Building-DART-v0.1-Software).
 
 These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04.
 
