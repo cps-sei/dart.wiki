@@ -18,7 +18,7 @@ To verify this example with 2 nodes and 5 rounds using CBMC run the following co
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc -n 2 -r 5 -s -o example-01.c example-01.dmpl
+dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.c example-01.dmpl
 cbmc example-01.c
 ```
 
@@ -32,11 +32,13 @@ The above uses a 10x10 grid hardcoded in the example. To verify with a different
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 -n 2 -r 5 -s -o example-01.c example-01.dmpl
+dmplc --DX 6 --DY 6 --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.c example-01.dmpl
 cbmc example-01.c
 ```
 
-You can change the number of nodes and rounds via the options `-n` and `-r` to `dmplc` respectively. Run `dmplc -h` for a full list of options.
+You can change the number of nodes and rounds via the options `--roles` and `-r` to `dmplc` respectively. Specifically, to verify with `N` nodes, use the option `--roles uav:Uav:N`. Run `dmplc -h` for a full list of options.
+
+#DONE UPTO HERE
 
 ## Verification of Buggy Version
 
