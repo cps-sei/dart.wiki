@@ -38,8 +38,6 @@ cbmc example-01.c
 
 You can change the number of nodes and rounds via the options `--roles` and `-r` to `dmplc` respectively. Specifically, to verify with `N` nodes, use the option `--roles uav:Uav:N`. Run `dmplc -h` for a full list of options.
 
-#DONE UPTO HERE
-
 ## Verification of Buggy Version
 
 To demonstrate the power of model checking, we have also created two versions of this example that have subtle bugs in the way a cell is locked. You can verify them and find that a counterexample to the collision avoidance property exists as follows:
@@ -48,7 +46,7 @@ To demonstrate the power of model checking, we have also created two versions of
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc -n 2 -r 5 -s -o example-01.bug1.c example-01.bug1.dmpl
+dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.bug1.c example-01.bug1.dmpl
 cbmc example-01.bug1.c
 ```
 
@@ -56,9 +54,11 @@ cbmc example-01.bug1.c
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc -n 2 -r 5 -s -o example-01.bug2.c example-01.bug2.dmpl
+dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.bug2.c example-01.bug2.dmpl
 cbmc example-01.bug2.c
 ```
+
+#DONE UPTO HERE
 
 ## Simulation
 
