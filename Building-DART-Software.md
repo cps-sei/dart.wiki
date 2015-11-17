@@ -24,7 +24,7 @@ For convenience, we have packaged all remaining installation instructions into a
 cd /tmp
 git clone https://github.com/cps-sei/dart.git
 cd dart
-./install.sh $HOME/dart-install
+./install.sh $HOME/dart-install 0.1
 ```
 
 **Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **Note** also that the script will require your password to install packages via `sudo`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one.
