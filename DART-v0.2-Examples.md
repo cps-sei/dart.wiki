@@ -58,8 +58,6 @@ dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.bug2.c example-01.
 cbmc example-01.bug2.c
 ```
 
-#DONE UPTO HERE
-
 ## Simulation
 
 To run the basic collision avoidance example with 3 DART nodes, enter the following commands.
@@ -88,9 +86,9 @@ To verify this example with 5 rounds using CBMC run the following commands:
 cd $DMPL_ROOT/docs/tutorial
 # sequentialize
 -- FOR 10x10 grid : expect 15 min. to model check --
-dmplc -n 5 -r 5 -s -o example-02.c example-02.dmpl example-02-AADL.dmpl
+dmplc --roles uav:Leader:1:uav:Protector:4 -r 5 -s -rp NoCollision -o example-02.c example-02.dmpl example-02-AADL.dmpl
 -- FOR 6x6 grid : expect 13 sec. to model check --
-dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-02.c example-02.dmpl example-02-AADL.dmpl
+dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:4 -r 5 -s -rp NoCollision -o example-02.c example-02.dmpl example-02-AADL.dmpl
 #
 # now model check
 cbmc example-02.c
@@ -101,6 +99,8 @@ This should finish in about 15m (intel core i7, 3+ GHz) for 10x10 grid, and 13s 
 ```
 VERIFICATION SUCCESSFUL
 ```
+
+#DONE UPTO HERE
 
 To illustrate a verification failure, run the following commands:
 
