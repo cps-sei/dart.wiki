@@ -138,7 +138,7 @@ To verify this example with 5 rounds using CBMC run the following commands:
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc -n 9 -r 5 -s -o example-03.c example-03.dmpl
+dmplc --roles uav:Leader:1:uav:Protector:8 -r 5 -s -rp NoCollision -o example-03.c example-03.dmpl
 cbmc example-03.c
 ```
 
@@ -152,7 +152,7 @@ The above uses a 10x10 grid hardcoded in the example. To verify with a different
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 -n 9 -r 5 -s -o example-03.c example-03.dmpl
+dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:8 -r 5 -s -rp NoCollision -o example-03.c example-03.dmpl
 cbmc example-03.c
 ```
 
