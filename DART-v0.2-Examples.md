@@ -182,7 +182,7 @@ This example cannot be verified with our current approach since its correctness 
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc -n 9 -r 10 -s -o example-04.c example-04.dmpl
+dmplc --roles uav:Leader:1:uav:Protector:8 -r 10 -s -rp NoCollision -o example-04.c example-04.dmpl
 cbmc example-04.c
 ```
 
@@ -196,7 +196,7 @@ The above uses a 10x10 grid hardcoded in the example. To verify with a different
 
 ```
 cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 -n 9 -r 10 -s -o example-04.c example-04.dmpl
+dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:8 -r 10 -s -rp NoCollision -o example-04.c example-04.dmpl
 cbmc example-04.c
 ```
 
