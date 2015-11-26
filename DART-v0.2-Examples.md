@@ -14,13 +14,12 @@ This example demonstrates a synchronous collision avoidance protocol between dis
 
 ## Verification of Correct Version
 
-To verify this example with 2 nodes and 5 rounds using CBMC run the following commands:
+To verify this example with 2 nodes and 5 rounds for a 10x10 grid (**WARNING:** Most verifications for a 10x10 grid will take a long time to complete) run the following commands:
 
 ```
 cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.verif
 ```
-
-The above uses a 10x10 grid hardcoded in the example. To verify with a different grid size, e.g., 6x6, run the following commands:
+To verify for a 6x6 grid, run the following commands:
 
 ```
 cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01-6x6.verif
