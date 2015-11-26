@@ -17,26 +17,16 @@ This example demonstrates a synchronous collision avoidance protocol between dis
 To verify this example with 2 nodes and 5 rounds using CBMC run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.c example-01.dmpl
-cbmc example-01.c
-```
-
-This should finish with the following line:
-
-```
-VERIFICATION SUCCESSFUL
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.verif
 ```
 
 The above uses a 10x10 grid hardcoded in the example. To verify with a different grid size, e.g., 6x6, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.c example-01.dmpl
-cbmc example-01.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01-6x6.verif
 ```
 
-You can change the number of nodes and rounds via the options `--roles` and `-r` to `dmplc` respectively. Specifically, to verify with `N` nodes, use the option `--roles uav:Uav:N`. Run `dmplc -h` for a full list of options.
+Look at `dmpl-verif.sh` and `example-01-6x6.verif` for details. Run `dmplc -h` for a full list of options.
 
 ## Verification of Buggy Version
 
@@ -45,17 +35,13 @@ To demonstrate the power of model checking, we have also created two versions of
 ### Buggy Version 1
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.bug1.c example-01.bug1.dmpl
-cbmc example-01.bug1.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.bug1.verif
 ```
 
 ### Buggy Version 2
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --roles uav:Uav:2 -r 5 -s -rp NoCollision -o example-01.bug2.c example-01.bug2.dmpl
-cbmc example-01.bug2.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.bug2.verif
 ```
 
 ## Simulation
@@ -63,15 +49,13 @@ cbmc example-01.bug2.c
 To run the basic collision avoidance example with 3 DART nodes, enter the following commands.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-01.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-01.mission
 ```
 
 A V-REP window will open and simulation will start automatically. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex01-1) of what you can expect to see. Output from all processes spawned (V-REP and the 3 DART nodes) will be saved in `outdir`. Replace `outdir` with any suitable directory name by editing `example-01.mission` and rerunning the simulation. You can also change other simulation parameters by editing `example-01.mission` appropriately. This holds for all examples here. To run with a slightly different initial configuration, enter the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-01-2.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-01-2.mission
 ```
 
 Here is a [video](http://cps-sei.github.io/dart/videos.html#ex01-2) of what you can expect to see.
@@ -80,38 +64,22 @@ Here is a [video](http://cps-sei.github.io/dart/videos.html#ex01-2) of what you 
 
 ## Verification
 
-To verify this example with 5 rounds using CBMC run the following commands:
+To verify this example with 5 rounds for a 10x10 grid run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-# sequentialize
--- FOR 10x10 grid : expect 15 min. to model check --
-dmplc --roles uav:Leader:1:uav:Protector:4 -r 5 -s -rp NoCollision -o example-02.c example-02.dmpl example-02-AADL.dmpl
--- FOR 6x6 grid : expect 13 sec. to model check --
-dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:4 -r 5 -s -rp NoCollision -o example-02.c example-02.dmpl example-02-AADL.dmpl
-#
-# now model check
-cbmc example-02.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-02.verif
 ```
 
-This should finish in about 15m (intel core i7, 3+ GHz) for 10x10 grid, and 13s for 6x6 grid, and end with the following line:
+To verify this example with 5 rounds for a 6x6 grid run the following commands:
 
 ```
-VERIFICATION SUCCESSFUL
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-02-6x6.verif
 ```
 
 To illustrate a verification failure, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:4 -r 5 -s -rp NoCollision -o example-02.bug1.c example-02.bug1.dmpl example-02-AADL.dmpl
-cbmc example-02.bug1.c
-```
-
-and you will see CBMC terminate with:
-
-```
-VERIFICATION FAILED
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-02.bug1.verif
 ```
 
 ## Simulation
@@ -119,41 +87,29 @@ VERIFICATION FAILED
 To run the five UAV tight-formation leader-protection example on a large map, enter the following commands. Simulation will start automatically in a new V-REP window.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-02.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-02.mission
 ```
 
 To run the example on a small map, enter the following commands. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex02-1) of what you can expect to see.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-02-2.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-02-2.mission
 ```
 
 # Example 3. UAV Leader Protection: 9 UAVs Loose Formation
 
 ## Verification
 
-To verify this example with 5 rounds using CBMC run the following commands:
+To verify this example with 5 rounds for a 10x10 grid run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --roles uav:Leader:1:uav:Protector:8 -r 5 -s -rp NoCollision -o example-03.c example-03.dmpl
-cbmc example-03.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-03.verif
 ```
 
-This should finish with the following line:
+To verify this example with 5 rounds for a 6x6 grid run the following commands:
 
 ```
-VERIFICATION SUCCESSFUL
-```
-
-The above uses a 10x10 grid hardcoded in the example. To verify with a different grid size, e.g., `6x6`, run the following commands.
-
-```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:8 -r 5 -s -rp NoCollision -o example-03.c example-03.dmpl
-cbmc example-03.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-03-6x6.verif
 ```
 
 ## Simulation
@@ -161,15 +117,13 @@ cbmc example-03.c
 To run the five UAV tight-formation leader-protection example on a large map, enter the following commands.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-03.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-03.mission
 ```
 
 To run the example on a small map, enter the following commands. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex03-1) of what you can expect to see.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-03-2.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-03-2.mission
 ```
 
 NOTE: remember to disable any firewalls or enable multicast for the firewall or the V-REP simulation will not progress due to lost messages. 
@@ -181,29 +135,13 @@ NOTE: remember to disable any firewalls or enable multicast for the firewall or 
 This example cannot be verified with our current approach since its correctness depends on assumptions about the relative velocities of the different nodes. This is something we cannot model at the moment, but is part of our ongoing research. To verify this example with 10 rounds using CBMC run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --roles uav:Leader:1:uav:Protector:8 -r 10 -s -rp NoCollision -o example-04.c example-04.dmpl
-cbmc example-04.c
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-04.verif
 ```
 
-This should finish with the following line:
+The above uses a 10x10 grid. To verify for a 6x6 grid, run the following commands:
 
 ```
-VERIFICATION FAILED
-```
-
-The above uses a 10x10 grid hardcoded in the example. To verify with a different grid size, e.g., 6x6, run the following commands:
-
-```
-cd $DMPL_ROOT/docs/tutorial
-dmplc --DX 6 --DY 6 --roles uav:Leader:1:uav:Protector:8 -r 10 -s -rp NoCollision -o example-04.c example-04.dmpl
-cbmc example-04.c
-```
-
-which should also finish with the following line (but more quickly):
-
-```
-VERIFICATION FAILED
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-04-6x6.verif
 ```
 
 ## Simulation
@@ -211,15 +149,13 @@ VERIFICATION FAILED
 To run the nine UAV tight-formation leader-protection example on a large map, enter the following commands.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-04.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-04.mission
 ```
 
 To run the example on a small map, enter the following commands. Here is a [video](http://cps-sei.github.io/dart/videos.html#ex04-1) of what you can expect to see.
 
 ```
-cd $DMPL_ROOT/docs/tutorial
-dmpl-sim.sh example-04-2.mission
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh example-04-2.mission
 ```
 
 # Example 5. UAV Leader Protection: 5 UAVs with Self-Adaptive Formation Change
@@ -235,29 +171,13 @@ dmpl-sim.sh example-04-2.mission
 To verify this example with 5 rounds using CBMC run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
-dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-05.c example-05.dmpl
-cbmc example-05.c
-```
-
-This should finish with the following line:
-
-```
-VERIFICATION SUCCESSFUL
+cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh example-05.verif
 ```
 
 To see a verification failure, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
-dmplc --DX 6 --DY 6 -n 5 -r 5 -s -o example-05.bug1.c example-05.bug1.dmpl
-cbmc example-05.bug1.c
-```
-
-This should finish with the following line:
-
-```
-VERIFICATION FAILED
+cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh example-05.bug1.verif
 ```
 
 ## Simulation
@@ -265,9 +185,7 @@ VERIFICATION FAILED
 To run the example on a small map, enter the following command. The top right quadrant of the map is red, indicating an area with high hazard. Once all 5 UAVs are visible in the V-Rep window, click the play button in the window.
 
 ```
-cd $DMPL_ROOT/docs/tutorial/example-05/dmpl
-make example-05
-dmpl-sim.sh example-05.mission
+cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && make example-05 && dmpl-sim.sh example-05.mission
 ```
 
 Here is a [video](http://cps-sei.github.io/dart/videos.html#ex05-1) of what you might expect to see. Note that the nodes switch to the tight formation before they enter the high hazard area, and back to the loose formation after they leave the high hazard area.
