@@ -1,5 +1,3 @@
-# This Page Is Under Construction. See [v0.1](DART-v0.1-Examples) instead.
-
 **Note:** To run all the commands in these examples, you have to first [Build the DART Software](Building-DART-v0.2-Software). Since DMPLC, MADARA and GAMS keep evolving rapidly, these examples have only been tested with specific branches of these tools. It is therefore important to install DART using our [instructions](Building-DART-v0.2-Software) since they ensure that appropriate branches have been compiled. Also, to perform the verification steps, you have to download and install `CBMC` either from their [website](http://www.cprover.org/cbmc), or on Ubuntu:
 
 ```
