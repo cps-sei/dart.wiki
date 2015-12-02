@@ -20,7 +20,7 @@ cd dart
 # Install Packages
 
 ```
-sudo apt-get install perl git build-essential subversion libboost-all-dev bison flex realpath cbmc tk xvfb
+sudo apt-get install perl git build-essential subversion libboost-all-dev bison flex realpath cbmc tk xvfb libyaml-cpp-dev
 ```
 
 # Install Madara
