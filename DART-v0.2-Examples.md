@@ -15,12 +15,12 @@ This example demonstrates a synchronous collision avoidance protocol between dis
 To verify this example with 2 nodes and 5 rounds for a 10x10 grid (**WARNING:** Most verifications for a 10x10 grid will take a long time to complete) run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-01.verif
 ```
 To verify for a 6x6 grid, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01-6x6.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-01-6x6.verif
 ```
 
 Look at `dmpl-verif.sh` and `example-01-6x6.verif` for details. Run `dmplc -h` for a full list of options.
@@ -32,13 +32,13 @@ To demonstrate the power of model checking, we have also created two versions of
 ### Buggy Version 1
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.bug1.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-01.bug1.verif
 ```
 
 ### Buggy Version 2
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-01.bug2.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-01.bug2.verif
 ```
 
 ## Simulation
@@ -64,19 +64,19 @@ Here is a [video](http://cps-sei.github.io/dart/videos.html#ex01-2) of what you 
 To verify this example with 5 rounds for a 10x10 grid run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-02.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-02.verif
 ```
 
 To verify this example with 5 rounds for a 6x6 grid run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-02-6x6.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-02-6x6.verif
 ```
 
 To illustrate a verification failure, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-02.bug1.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-02.bug1.verif
 ```
 
 ## Simulation
@@ -100,13 +100,13 @@ cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh -b example-02-2.mission
 To verify this example with 5 rounds for a 10x10 grid run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-03.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-03.verif
 ```
 
 To verify this example with 5 rounds for a 6x6 grid run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-03-6x6.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-03-6x6.verif
 ```
 
 ## Simulation
@@ -132,13 +132,13 @@ NOTE: remember to disable any firewalls or enable multicast for the firewall or 
 This example cannot be verified with our current approach since its correctness depends on assumptions about the relative velocities of the different nodes. This is something we cannot model at the moment, but is part of our ongoing research. To verify this example with 10 rounds using CBMC run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-04.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-04.verif
 ```
 
 The above uses a 10x10 grid. To verify for a 6x6 grid, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh example-04-6x6.verif
+cd $DMPL_ROOT/docs/tutorial && dmpl-verif.sh -b example-04-6x6.verif
 ```
 
 ## Simulation
@@ -168,13 +168,13 @@ cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh -b example-04-2.mission
 To verify this example with 5 rounds using CBMC run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh example-05.verif
+cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh -b example-05.verif
 ```
 
 To see a verification failure, run the following commands:
 
 ```
-cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh example-05.bug1.verif
+cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh -b example-05.bug1.verif
 ```
 
 ## Simulation
