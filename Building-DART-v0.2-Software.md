@@ -15,7 +15,7 @@ cd dart
 ./install.sh $HOME/dart-install 0.2.3
 ```
 
-**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. **Note** also that the script will require your password to install packages via `sudo`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one. **Note** These commands will install DART version 0.2.3, which is the latest 0.2 release. You can also replace 0.2.3 by 0.2.2 or 0.2.1 to install an earlier version. This holds for the remaining commands on this page as well.
+**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one. **Note** These commands will install DART version 0.2.3, which is the latest 0.2 release. You can also replace 0.2.3 by 0.2.2 or 0.2.1 to install an earlier version. This holds for the remaining commands on this page as well.
 
 # Install Packages
 
