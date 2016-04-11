@@ -78,7 +78,7 @@ Then unpack the package to a folder called `vrep` and set appropriate environmen
 ```
 cd $HOME
 mkdir vrep
-tar xfz vrep.tar.gz -C vrep --strip-components 1 #or tar xfz V-REP_PRO_EDU_V3_3_0_64_Linux.tar.gz -C vrep  --strip-components 1
+tar xfz vrep.tar.gz -C vrep --strip-components 1
 export VREP_ROOT=$HOME/vrep
 ```
 
