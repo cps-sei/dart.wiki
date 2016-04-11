@@ -63,14 +63,14 @@ export LD_LIBRARY_PATH=$JAVA_ROOT/jre/lib/amd64/server:$LD_LIBRARY_PATH
 
 # Install V-REP
 
-Download the EDU version of V-REP from here: http://www.coppeliarobotics.com/downloads.html. We tested with version 3.2.3. The following commands assume that the downloaded package is saved in `$HOME` and called `vrep.tar.gz`. The current version of V-REP (as of 17 DEC 2015) is now above 3.2.3, and the DART software has not been tested with anything beyond that, therefore, the following links point to the version stated above.
+Download the EDU version of V-REP from here: http://www.coppeliarobotics.com/downloads.html. We tested with version 3.3.0. The following commands assume that the downloaded package is saved in `$HOME` and called `vrep.tar.gz`. The current version of V-REP (as of 11 APR 2016) is 3.3.0, and the DART software has not been tested with anything beyond that, therefore, the following links point to the version stated above.
 
 ```
 cd $HOME
-wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_2_3_64_Linux.tar.gz
-wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_2_3_Linux.tar.gz
-wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_2_3_Mac.zip
-wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_2_3_Setup.exe
+wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_3_0_64_Linux.tar.gz
+wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_3_0_Linux.tar.gz
+wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_3_0_Mac.zip
+wget http://coppeliarobotics.com/V-REP_PRO_EDU_V3_3_0_Setup.exe
 ```
 
 Then unpack the package to a folder called `vrep` and set appropriate environment variables:
@@ -78,7 +78,7 @@ Then unpack the package to a folder called `vrep` and set appropriate environmen
 ```
 cd $HOME
 mkdir vrep
-tar xfz vrep.tar.gz -C vrep --strip-components 1 #or tar xfz V-REP_PRO_EDU_V3_2_3_64_Linux.tar.gz -C vrep  --strip-components 1
+tar xfz vrep.tar.gz -C vrep --strip-components 1 #or tar xfz V-REP_PRO_EDU_V3_3_0_64_Linux.tar.gz -C vrep  --strip-components 1
 export VREP_ROOT=$HOME/vrep
 ```
 
