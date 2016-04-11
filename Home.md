@@ -4,5 +4,5 @@ recommend the following order:
 
 * Learn about [DART](http://cps-sei.github.io/dart), our [vision](http://cps-sei.github.io/dart/vision.html) and [research](http://cps-sei.github.io/dart/research.html).
 * Watch [videos](http://cps-sei.github.io/dart/videos.html) demonstrating what DART can do.
-* Learn how to download and [Build DART Software](Building-DART-v0.2-Software).
+* Learn how to download and [Build DART Software](Building-DART-v0.2+-Software).
 * Go through the [DART Examples](DART-v0.2-Examples) explaining how DART works.
