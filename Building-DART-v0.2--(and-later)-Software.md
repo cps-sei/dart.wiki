@@ -12,7 +12,7 @@ For convenience, we have packaged all remaining installation instructions into a
 cd /tmp
 git clone https://github.com/cps-sei/dart.git
 cd dart
-./install.sh $HOME/dart-install -v 0.3.1
+./install.sh $HOME/dart-install 0.3.1
 ```
 
 **Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one. **Note** These commands will install DART version 0.3.1, which is the latest release. You can also replace 0.3.1 by 0.3.0, 0.2.3, 0.2.2 or 0.2.1 to install an earlier version. This holds for the remaining commands on this page as well.
