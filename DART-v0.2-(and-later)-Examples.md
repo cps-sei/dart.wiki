@@ -208,6 +208,7 @@ cd $DMPL_ROOT
 make clean >/dev/null 2>&1; git checkout example-04
 make clean; make MZSRM=0
 ```
+
 # Example 6. Multi-Group Coordination
 
 This example has two groups of quadcopters moving along separate paths but coordinating to avoid collisions. Each group has a leader at the center surrounded by 4 protectors. The two group leaders only share minimal information needed to avoid collision between their respective groups. The groups synchronize after reaching the midpoint of their paths.
@@ -221,3 +222,17 @@ cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh -b example-09c.mission
 ```
 
 Here is a [video](http://cps-sei.github.io/dart/videos.html#ex09c) of what you might expect to see. Playing at high speed is advised.
+
+# Example 7. Obstacle Detection and 3D movement
+
+This example has three quadcopters, each with two sensors (forward and downward) to detect friendly (green) and adversarial (red) obstacles. The nodes move up to avoid both types of obstacles. However, they move much higher for the adversarial obstacles compared to the friendly ones. 
+
+## Simulation
+
+To run the example, enter the following command.
+
+```
+cd $DMPL_ROOT/docs/tutorial/bud && dmpl-sim.sh -b bud-example-12.mission
+```
+
+Here is a [video](http://cps-sei.github.io/dart/videos.html#bud-ex12) of what you might expect to see. Playing at high speed is advised.
