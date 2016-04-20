@@ -179,7 +179,7 @@ cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && dmpl-verif.sh -b example-05.bug1.
 
 ## Simulation
 
-To run the example on a small map, enter the following command. The top right quadrant of the map is red, indicating an area with high hazard. Once all 5 UAVs are visible in the V-Rep window, click the play button in the window.
+To run the example on a small map, enter the following command. The top right quadrant of the map is red, indicating an area with high hazard.
 
 ```
 cd $DMPL_ROOT/docs/tutorial/example-05/dmpl && make example-05 && dmpl-sim.sh -b example-05.mission
@@ -208,3 +208,16 @@ cd $DMPL_ROOT
 make clean >/dev/null 2>&1; git checkout example-04
 make clean; make MZSRM=0
 ```
+# Example 6. Multi-Group Coordination
+
+This example has two groups of quadcopters moving along separate paths but coordinating to avoid collisions. Each group has a leader at the center surrounded by 4 protectors. The two group leaders only share minimal information needed to avoid collision between their respective groups. The groups synchronize after reaching the midpoint of their paths.
+
+## Simulation
+
+To run the example on a small map, enter the following command. The top right quadrant of the map is red, indicating an area with high hazard.
+
+```
+cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh -b example-09c.mission
+```
+
+Here is a [video](http://cps-sei.github.io/dart/videos.html#ex09c) of what you might expect to see. Playing at high speed is advised.
