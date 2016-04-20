@@ -214,7 +214,7 @@ This example has two groups of quadcopters moving along separate paths but coord
 
 ## Simulation
 
-To run the example on a small map, enter the following command. The top right quadrant of the map is red, indicating an area with high hazard.
+To run the example, enter the following command.
 
 ```
 cd $DMPL_ROOT/docs/tutorial && dmpl-sim.sh -b example-09c.mission
