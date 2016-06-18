@@ -47,7 +47,7 @@ perl $ACE_ROOT/bin/mwc.pl -type gnuace ace.mwc
 make
 
 #MADARA
-git clone -b dart-0.3.2 git://git.code.sf.net/p/madara/code $HOME/madara
+git clone --depth 1 -b dart-0.3.2 git://git.code.sf.net/p/madara/code $HOME/madara
 cd $MADARA_ROOT
 perl $ACE_ROOT/bin/mwc.pl -type gnuace MADARA.mwc
 make tests=1
@@ -88,7 +88,7 @@ Checkout and compile GAMS as follows.
 
 ```
 cd $HOME
-git clone -b dart-0.3.2 https://github.com/jredmondson/gams.git gams
+git clone --depth 1 -b dart-0.3.2 https://github.com/jredmondson/gams.git gams
 
 export GAMS_ROOT=$HOME/gams
 export LD_LIBRARY_PATH=$GAMS_ROOT/lib:$LD_LIBRARY_PATH
@@ -105,7 +105,7 @@ This step is optional unless you want to use the ZSRM scheduler. For our current
 
 ```
 cd $HOME
-git clone https://github.com/cps-sei/mzsrm.git mzsrm
+git clone --depth 1 https://github.com/cps-sei/mzsrm.git mzsrm
 export MZSRM_ROOT=$HOME/mzsrm
 cd $MZSRM_ROOT && make
 ```
@@ -151,7 +151,7 @@ Checkout and compile DMPLC.
 
 ```
 cd $HOME
-git clone -b release-0.3.2 https://github.com/cps-sei/dmplc.git
+git clone --depth 1 -b release-0.3.2 https://github.com/cps-sei/dmplc.git
 
 export DMPL_ROOT=$HOME/dmplc
 export PATH=$DMPL_ROOT/src/dmplc:$PATH
