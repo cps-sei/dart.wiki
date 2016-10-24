@@ -1,4 +1,4 @@
-These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. They are for building DART v0.2.x and later (the latest version is 0.4.0). We also have instructions for [building DART v0.1](Building-DART-v0.1-Software).
+These instructions have been tested on freshly installed VMs of Xubuntu 14.04, 15.04, and 15.10. They are for building DART v0.2.x and later (the latest version is 0.4.0). We also have instructions for [building DART v0.1](Building-DART-v0.1-Software).
 
 # Install PRISM Model Checker
 
