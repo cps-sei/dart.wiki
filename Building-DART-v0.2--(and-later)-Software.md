@@ -1,4 +1,4 @@
-These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. They are for building DART v0.2.x and later (the latest version is 0.3.2). We also have instructions for [building DART v0.1](Building-DART-v0.1-Software).
+These instructions have been tested on freshly installed VMs of Xubuntu 14.04 and 15.04. They are for building DART v0.2.x and later (the latest version is 0.4.0). We also have instructions for [building DART v0.1](Building-DART-v0.1-Software).
 
 # Install PRISM Model Checker
 
@@ -12,10 +12,10 @@ For convenience, we have packaged all remaining installation instructions into a
 cd /tmp
 git clone https://github.com/cps-sei/dart.git
 cd dart
-./install.sh $HOME/dart-install 0.3.2
+./install.sh $HOME/dart-install 0.4.0
 ```
 
-**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one. **Note** These commands will install DART version 0.3.2, which is the latest release. You can also replace 0.3.2 by 0.3.1, 0.3.0, 0.2.3, 0.2.2 or 0.2.1 to install an earlier version. This holds for the remaining commands on this page as well.
+**Note** that the argument to `install.sh` should be a fully qualified path, e.g., `$HOME/dart-install` but not `dart-install` or `./dart-install`. However, instead of using the script, you can also follow the instructions in the rest of this page one by one. **Note** These commands will install DART version 0.4.0, which is the latest release. You can also replace 0.4.0 by 0.3.2, 0.3.1, 0.3.0, 0.2.3, 0.2.2 or 0.2.1 to install an earlier version. This holds for the remaining commands on this page as well.
 
 # Install Packages
 
@@ -47,7 +47,7 @@ perl $ACE_ROOT/bin/mwc.pl -type gnuace ace.mwc
 make
 
 #MADARA
-git clone --depth 1 -b dart-0.3.2 git://git.code.sf.net/p/madara/code $HOME/madara
+git clone --depth 1 -b dart-0.4.0 git://git.code.sf.net/p/madara/code $HOME/madara
 cd $MADARA_ROOT
 perl $ACE_ROOT/bin/mwc.pl -type gnuace MADARA.mwc
 make tests=1
@@ -88,7 +88,7 @@ Checkout and compile GAMS as follows.
 
 ```
 cd $HOME
-git clone --depth 1 -b dart-0.3.2 https://github.com/jredmondson/gams.git gams
+git clone --depth 1 -b dart-0.4.0 https://github.com/jredmondson/gams.git gams
 
 export GAMS_ROOT=$HOME/gams
 export LD_LIBRARY_PATH=$GAMS_ROOT/lib:$LD_LIBRARY_PATH
@@ -151,7 +151,7 @@ Checkout and compile DMPLC.
 
 ```
 cd $HOME
-git clone --depth 1 -b release-0.3.2 https://github.com/cps-sei/dmplc.git
+git clone --depth 1 -b release-0.4.0 https://github.com/cps-sei/dmplc.git
 
 export DMPL_ROOT=$HOME/dmplc
 export PATH=$DMPL_ROOT/src/dmplc:$PATH
